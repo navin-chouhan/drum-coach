@@ -41,7 +41,7 @@ jobs:
       - name: Select Xcode (fails if the image doesn't have this version)
         id: xcode
         run: scripts/ci-ios-build.sh select-xcode
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           cache: npm # npm's tarball cache only; npm ci still checks every tarball against the lockfile's sha512
